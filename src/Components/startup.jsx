@@ -1,34 +1,59 @@
-import React from "react";
+import React, { useEffect } from "react";
 
 function Startup() {
+    useEffect(() => {
+        const handleStart = (event) => {
+            if (event.code === "Space") {
+                const orbits = document.querySelectorAll('.orbit');
+
+                orbits.forEach((orbit, index) => {
+                    const style = window.getComputedStyle(orbit);
+                    let duration = 500 + (index * 200) + "ms";
+                    const matrix = new DOMMatrixReadOnly(style.transform);
+                    const currentRotation = Math.round(Math.atan2(matrix.b, matrix.a) * (180 / Math.PI));
+                    orbit.style.animation = 'none';
+                    orbit.style.transform = `translate(-50%, -50%) rotate(${currentRotation}deg)`;
+                    void orbit.offsetHeight;
+                    orbit.style.transition = `transform ${duration} ease-in-out`;
+                    orbit.style.transform = `translate(-50%, -50%) rotate(0deg)`;
+                });
+            }
+        };
+        window.addEventListener('keydown', handleStart);
+        return () => {
+            window.removeEventListener('keydown', handleStart);
+        };
+    }, []);
+
     return (
-        <div class="logo">
-            <div class="sun">
-                <div class="mercury-orbit">
-                    <div class="mercury"></div>
+        <div className="logo">
+            <div className="sun">
+                <div className="mercury-orbit orbit">
+                    <div className="mercury"></div>
                 </div>
-                <div class="venus-orbit">
-                    <div class="venus"></div>
+                <div className="venus-orbit orbit">
+                    <div className="venus"></div>
                 </div>
-                <div class="earth-orbit">
-                    <div class="earth"></div>
+                <div className="earth-orbit orbit">
+                    <div className="earth"></div>
                 </div>
-                <div class="mars-orbit">
-                    <div class="mars"></div>
+                <div className="mars-orbit orbit">
+                    <div className="mars"></div>
                 </div>
-                <div class="jupiter-orbit">
-                    <div class="jupiter"></div>
+                <div className="jupiter-orbit orbit">
+                    <div className="jupiter"></div>
                 </div>
-                <div class="saturn-orbit">
-                    <div class="saturn"></div>
+                <div className="saturn-orbit orbit">
+                    <div className="saturn"></div>
                 </div>
-                <div class="uranus-orbit">
-                    <div class="uranus"></div>
+                <div className="uranus-orbit orbit">
+                    <div className="uranus"></div>
                 </div>
-                <div class="neptune-orbit">
-                    <div class="neptune"></div>
+                <div className="neptune-orbit orbit">
+                    <div className="neptune"></div>
                 </div>
             </div>
+            <p>Press Space!</p>
         </div>
     )
 }

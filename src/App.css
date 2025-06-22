@@ -6,6 +6,29 @@ html, body {
   overflow: hidden;
 }
 
+p {
+  position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+  color: white;
+  animation: pulsating 2s infinite;
+}
+@keyframes pulsating {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.05);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+}
 .logo {
   position: absolute;
   width: 100vw;
@@ -151,7 +174,7 @@ html, body {
   box-shadow: 0 0 12px lightblue;
 }
 .neptune-orbit {
-  position: absolute;
+  position: absolute; 
   width: 480px;
   height: 480px;
   border-radius: 50%;
@@ -177,3 +200,4 @@ html, body {
   }
 }
 /* I WANT THE LOGO TO BE SO THAT ITS A NORMAL SOLAR SYSTEM AND THEN WHEN I LOG INTO THE PAGE THE PLANETS ALIGN A SPEAR STICKS THROUGH ALL THE PLANETS AND THE SUN TURNS INTO A BLACK HOLE AND THEN THE LOGO GOES TO LIKE THE TOP LEFT OF THE PAGE OR ANYWHERE REALLY LIKE THE TOP MIDDLE AND THE REST OF THE WEBSITE GETS RENDERED WITH THE LOGO NOW BEING THAT BLACKHOLE WITH A SPEAR IN IT AND I THINK ILL MAKE THE SPEAR LIKE A WHITE VERSION OF THE SPEAR FROM THE PROFANED GUARDIANS FIGHT */
+/* OK I ALSO HAVE ANOTHER IDEA WHAT IF I MAKE IT INTO A BLACK HOLE AND THEN LIKE IT BECOMES A SURVEILLANCE SYSTEM WHERE IT SHOWS WHAT IM WORKING ON AND STUFF*/
