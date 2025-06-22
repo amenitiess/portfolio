@@ -36,6 +36,21 @@ p {
   overflow: hidden;
   background-color: black;
 }
+.swirl {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  opacity: 0;
+  animation: rotate 3s linear infinite;
+  transition: opacity 0.3s ease-in;
+  transition-delay: 1.8s;
+}
+.appear {
+  opacity: 0.2;
+}
 .sun {
   position: absolute;
   top: 50%;
@@ -201,6 +216,7 @@ p {
   transform: translate(-50%, -50%);
   box-shadow: 0 0 12px darkblue;
 }
+
 @keyframes rotate {
   from {
     transform: translate(-50%, -50%) rotate(0deg);

@@ -9,6 +9,8 @@ function Startup() {
                 const orbits = document.querySelectorAll('.orbit');
                 const sun = document.querySelector('.sun');
                 const logo = document.querySelector('.logo');
+                const swirl = document.querySelector('.swirl');
+                swirl.classList.add('appear');
                 logo.style.animation = 'shrink 3s ease forwards';
                 logo.style['animationDelay'] = '5s';
                 sun.classList.add('black-hole');
@@ -33,7 +35,9 @@ function Startup() {
 
     return (
         <div className="logo">
-            <div className="sun"></div>
+            <div className="sun">
+                <img className= "swirl" src="swirl.png" />
+            </div>
             <div className="mercury-orbit orbit">
                 <div className="mercury"></div>
             </div>
