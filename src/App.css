@@ -3,6 +3,7 @@ html, body {
   height: 100vh;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
   overflow: hidden;
 }
 
@@ -216,7 +217,14 @@ p {
   transform: translate(-50%, -50%);
   box-shadow: 0 0 12px darkblue;
 }
-
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }  
+  to {
+    transform: rotate(360deg);
+  }
+}
 @keyframes rotate {
   from {
     transform: translate(-50%, -50%) rotate(0deg);
@@ -233,7 +241,7 @@ p {
     transform: translate(-50%, -50%) scale(0.1);
   }
   100% {
-    transform: translate(-50%, -50%) scale(8);
+    transform: translate(-50%, -50%) scale(7.5);
   }
 }
 @keyframes shrink {
@@ -241,7 +249,7 @@ p {
     transform: scale(1);
   }
   100% {
-    transform: translate(-45%, -40%) scale(0.2);
+    transform: scale(0.8);
   }
 }
 /* I WANT THE LOGO TO BE SO THAT ITS A NORMAL SOLAR SYSTEM AND THEN WHEN I LOG INTO THE PAGE THE PLANETS ALIGN A SPEAR STICKS THROUGH ALL THE PLANETS AND THE SUN TURNS INTO A BLACK HOLE AND THEN THE LOGO GOES TO LIKE THE TOP LEFT OF THE PAGE OR ANYWHERE REALLY LIKE THE TOP MIDDLE AND THE REST OF THE WEBSITE GETS RENDERED WITH THE LOGO NOW BEING THAT BLACKHOLE WITH A SPEAR IN IT AND I THINK ILL MAKE THE SPEAR LIKE A WHITE VERSION OF THE SPEAR FROM THE PROFANED GUARDIANS FIGHT */
