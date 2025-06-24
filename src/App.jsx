@@ -1,6 +1,6 @@
 import { useState, useEffect, use } from 'react'
 import './App.css'
-import Startup from './Components/startup'
+import Startup from './Components/Startup'
 import CustomText from './Components/CustomText'
 
 function App() {
