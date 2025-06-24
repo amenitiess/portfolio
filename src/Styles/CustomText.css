@@ -16,7 +16,14 @@
     transition: transform 1s ease-in-out, opacity 1s ease-in-out;
 }
 
-.textAppear {
+.textAppearLeft {
     transform: translate(10%);
     opacity: 1;
+}
+.textAppearRight {
+    transform: translate(-10%);
+    opacity: 1;
+}
+.textAppearRightContainer {
+    left: 90%;
 }

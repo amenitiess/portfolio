@@ -2,10 +2,10 @@ import React, {useEffect} from "react";
 
 import '../Styles/CustomText.css';
 
-function CustomText({color, text, animate}) {    return (
+function CustomText({color, text, animate, direction}) {    return (
         <div>
-            <div className="customTextContainer">
-                <p className={`customText ${animate ? 'textAppear' : ''}`} style={{color: color}}>{text}</p>
+            <div className={`customTextContainer textAppear${direction}Container`}>
+                <p className={`customText ${animate ? `textAppear${direction}` : ''}`} style={{color: color}}>{text}</p>
             </div>
         </div>
     );

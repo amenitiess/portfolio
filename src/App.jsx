@@ -24,7 +24,8 @@ function App() {
   return (
       <div>
         <Startup />
-        {showText && <CustomText text={'Give me sirens and a cyclops, Give me giants and a hydra'} color={'cyan'} animate={animateText} />}
+        {showText && <CustomText text={'Give me sirens and a cyclops, Give me giants and a hydra'} color={'white'} animate={animateText} direction={'Left'} />}
+        {showText && <CustomText text={'I know life and fate is scary but I wanna be legendary'} color={'white'} animate={animateText} direction={'Right'} />}
       </div>
   )
 }
