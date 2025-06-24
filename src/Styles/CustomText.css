@@ -1,0 +1,22 @@
+.customTextContainer {
+    position: absolute;
+    width: 20%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 50%;
+    left: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.customText {
+    opacity: 0;
+    font-size: 50px;
+    transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+}
+
+.textAppear {
+    transform: translate(10%);
+    opacity: 1;
+}

@@ -1,0 +1,248 @@
+
+.words {
+  position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+  color: white;
+  animation: pulsating 2s infinite;
+}
+@keyframes pulsating {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.05);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+}
+.logo {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: black;
+}
+.swirl {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  opacity: 0;
+  animation: rotate 3s linear infinite;
+  transition: opacity 0.3s ease-in;
+  transition-delay: 1.8s;
+}
+.appear {
+  opacity: 0.08;
+}
+.sun {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  background-color: yellow;
+  background-image: none;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 20px yellow;
+  z-index: 2;
+  transition: background-color 0.3s ease-in, box-shadow 0.3s ease-in, transform 0.3s ease-in, animation 3s ease-in;
+  transition-delay: 1.8s;
+} 
+.sun.black-hole {
+  background-color: black;
+  box-shadow: 0 0 10px white;
+  animation: expand 3s forwards;
+  animation-delay: 1.8s;
+}
+.mercury-orbit {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 2s linear infinite;
+}
+.mercury {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: gray;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 5px gray;
+}
+.venus-orbit {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 4s linear infinite;
+}
+.venus {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background-color: orange;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 8px orange;
+}
+.earth-orbit {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 6s linear infinite;
+}
+.earth {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: blue;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px blue;
+}
+.mars-orbit {
+  position: absolute;
+  width: 235px;
+  height: 235px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 10s linear infinite;
+}
+.mars {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: red;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px red;
+}
+.jupiter-orbit {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 15s linear infinite;
+}
+.jupiter {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background-color: brown;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 15px brown;
+}
+.saturn-orbit {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 20s linear infinite;
+}
+.saturn {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  background-color: gold;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 15px gold;
+}
+.uranus-orbit {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 25s linear infinite;
+}
+.uranus {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background-color: lightblue;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 12px lightblue;
+}
+.neptune-orbit {
+  position: absolute; 
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  animation: rotate 30s linear infinite;
+}
+.neptune {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  background-color: darkblue;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 12px darkblue;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }  
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+@keyframes expand {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  10% {
+    transform: translate(-50%, -50%) scale(0.1);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(7.5);
+  }
+}
+@keyframes shrink {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0.8);
+  }
+}
+/* I WANT THE LOGO TO BE SO THAT ITS A NORMAL SOLAR SYSTEM AND THEN WHEN I LOG INTO THE PAGE THE PLANETS ALIGN A SPEAR STICKS THROUGH ALL THE PLANETS AND THE SUN TURNS INTO A BLACK HOLE AND THEN THE LOGO GOES TO LIKE THE TOP LEFT OF THE PAGE OR ANYWHERE REALLY LIKE THE TOP MIDDLE AND THE REST OF THE WEBSITE GETS RENDERED WITH THE LOGO NOW BEING THAT BLACKHOLE WITH A SPEAR IN IT AND I THINK ILL MAKE THE SPEAR LIKE A WHITE VERSION OF THE SPEAR FROM THE PROFANED GUARDIANS FIGHT */
+/* OK I ALSO HAVE ANOTHER IDEA WHAT IF I MAKE IT INTO A BLACK HOLE AND THEN LIKE IT BECOMES A SURVEILLANCE SYSTEM WHERE IT SHOWS WHAT IM WORKING ON AND STUFF*/

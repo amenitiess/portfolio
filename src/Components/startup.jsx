@@ -1,4 +1,5 @@
 import React, { useEffect } from "react";
+import '../Styles/Startup.css';
 
 function Startup() {
     useEffect(() => {
@@ -10,7 +11,7 @@ function Startup() {
                 const sun = document.querySelector('.sun');
                 const logo = document.querySelector('.logo');
                 const swirl = document.querySelector('.swirl');
-                swirl.classList.add('appear');
+                swirl.classList.add('appear')
                 logo.style.animation = 'shrink 1s ease-in-out forwards';
                 logo.style.animationDelay = '5s';
                 sun.classList.add('black-hole');
