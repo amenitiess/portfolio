@@ -29,6 +29,29 @@
   overflow: hidden;
   background-color: black;
 }
+.slider {
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 5px;
+  background-color: gray;
+  outline: none;
+  opacity: 0.7;
+  rotate: 45deg;
+  height: 10px;
+  position: absolute;
+  top: 30%;
+  left: 40%;
+  transform: translate(-50% -50%);
+}
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%; 
+  background-color: red;
+}
+
 .swirl {
   width: 100px;
   height: 100px;
@@ -44,6 +67,10 @@
 .appear {
   opacity: 0.08;
 }
+.planet {
+  position: absolute;
+  transition: top 1s ease, left 1s ease;
+}
 .sun {
   position: absolute;
   top: 50%;
@@ -57,7 +84,7 @@
   box-shadow: 0 0 20px yellow;
   z-index: 2;
   transition: background-color 0.3s ease-in, box-shadow 0.3s ease-in, transform 0.3s ease-in, animation 3s ease-in;
-  transition-delay: 1.8s;
+  transition-delay: 1s;
 } 
 .sun.black-hole {
   background-color: black;
@@ -76,6 +103,8 @@
 }
 .mercury {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 10px;
   height: 10px;
   background-color: gray;
@@ -94,6 +123,8 @@
 }
 .venus {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 15px;
   height: 15px;
   background-color: orange;
@@ -112,6 +143,8 @@
 }
 .earth {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 18px;
   height: 18px;
   background-color: blue;
@@ -130,6 +163,8 @@
 }
 .mars {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 20px;
   height: 20px;
   background-color: red;
@@ -148,6 +183,8 @@
 }
 .jupiter {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 40px;
   height: 40px;
   background-color: brown;
@@ -166,6 +203,8 @@
 }
 .saturn {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 35px;
   height: 35px;
   background-color: gold;
@@ -184,6 +223,8 @@
 }
 .uranus {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 30px;
   height: 30px;
   background-color: lightblue;
@@ -202,12 +243,18 @@
 }
 .neptune {
   position: absolute;
+  top: 0%;
+  left: 0%;
   width: 28px;
   height: 28px;
   background-color: darkblue;
   border-radius: 50%;
   transform: translate(-50%, -50%);
   box-shadow: 0 0 12px darkblue;
+}
+.reset {
+  top: 0%;
+  left: 0%;
 }
 @keyframes spin {
   from {
@@ -230,7 +277,7 @@
     transform: translate(-50%, -50%) scale(1);
   }
   10% {
-    transform: translate(-50%, -50%) scale(0.1);
+    transform: translate(-50%, -50%) scale(0.2);
   }
   100% {
     transform: translate(-50%, -50%) scale(7.5);
@@ -244,5 +291,3 @@
     transform: scale(0.8);
   }
 }
-/* I WANT THE LOGO TO BE SO THAT ITS A NORMAL SOLAR SYSTEM AND THEN WHEN I LOG INTO THE PAGE THE PLANETS ALIGN A SPEAR STICKS THROUGH ALL THE PLANETS AND THE SUN TURNS INTO A BLACK HOLE AND THEN THE LOGO GOES TO LIKE THE TOP LEFT OF THE PAGE OR ANYWHERE REALLY LIKE THE TOP MIDDLE AND THE REST OF THE WEBSITE GETS RENDERED WITH THE LOGO NOW BEING THAT BLACKHOLE WITH A SPEAR IN IT AND I THINK ILL MAKE THE SPEAR LIKE A WHITE VERSION OF THE SPEAR FROM THE PROFANED GUARDIANS FIGHT */
-/* OK I ALSO HAVE ANOTHER IDEA WHAT IF I MAKE IT INTO A BLACK HOLE AND THEN LIKE IT BECOMES A SURVEILLANCE SYSTEM WHERE IT SHOWS WHAT IM WORKING ON AND STUFF*/
