@@ -41,6 +41,11 @@ function Startup() {
             const sun = document.querySelector('.sun');
             const logo = document.querySelector('.logo');
             const swirl = document.querySelector('.swirl');
+            setTimeout(() => {
+                planets.forEach((planet) => {
+                    planet.style.opacity = 0;
+                })
+            }, 1000)
             sun.classList.add('black-hole')
             swirl.classList.add('appear')
         });

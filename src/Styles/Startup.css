@@ -83,14 +83,14 @@
   transform: translate(-50%, -50%);
   box-shadow: 0 0 20px yellow;
   z-index: 2;
-  transition: background-color 0.3s ease-in, box-shadow 0.3s ease-in, transform 0.3s ease-in, animation 3s ease-in;
+  transition: background-color 0.3s ease-in, box-shadow 0.3s ease-in, transform 0.3s ease-in, animation 0.3s ease-in;
   transition-delay: 1s;
 } 
 .sun.black-hole {
   background-color: black;
   box-shadow: 0 0 10px white;
   animation: expand 3s forwards;
-  animation-delay: 1.8s;
+  animation-delay: 1s;
 }
 .mercury-orbit {
   position: absolute;
