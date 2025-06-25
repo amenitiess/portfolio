@@ -6,24 +6,28 @@
     justify-content: center;
     align-items: center;
     top: 50%;
-    left: 10%;
     transform: translate(-50%, -50%);
 }
 
 .customText {
     opacity: 0;
-    font-size: 50px;
+    font-size: 30px;
     transition: transform 1s ease-in-out, opacity 1s ease-in-out;
 }
 
 .textAppearLeft {
     transform: translate(10%);
     opacity: 1;
+    text-align: left;
 }
 .textAppearRight {
     transform: translate(-10%);
     opacity: 1;
+    text-align: right;
 }
 .textAppearRightContainer {
     left: 90%;
+}
+.textAppearLeftContainer {
+    left: 10%;
 }

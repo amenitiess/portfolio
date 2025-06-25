@@ -10,8 +10,12 @@ function App() {
   
   useEffect(() => {
     const handleStart = (event) => {
-      if (event.code === "Space") {
-        const timer1 = setTimeout(() => setShowText(true), 5000);
+      if (event.code === "KeyE") {
+        const timer1 = setTimeout(() => {
+          setShowText(true)
+          document.body.classList.add('scrollEnable')
+          document.documentElement.classList.add('scrollEnable')
+        }, 5000);
         const timer2 = setTimeout(() => setAnimateText(true), 5010);
       }
     };
@@ -24,8 +28,8 @@ function App() {
   return (
       <div>
         <Startup />
-        {showText && <CustomText text={'Give me sirens and a cyclops, Give me giants and a hydra'} color={'white'} animate={animateText} direction={'Left'} />}
-        {showText && <CustomText text={'I know life and fate is scary but I wanna be legendary'} color={'white'} animate={animateText} direction={'Right'} />}
+        {showText && <CustomText text={"For 9 days I've stayed wide awake tryna make it home with no storm or tidal wave, I remain unopposed the bag is still closed and im getting closer to you..."} color={'white'} animate={animateText} direction={'Left'} />}
+        {showText && <CustomText text={"I can't wait to make some new memories... Time for me to be the father I never was. Why are my eyes and my heart and my soul so heavy?"} color={'white'} animate={animateText} direction={'Right'} />}
       </div>
   )
 }

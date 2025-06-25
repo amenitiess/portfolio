@@ -4,7 +4,7 @@ import '../Styles/Startup.css';
 function Startup() {
     useEffect(() => {
         const handleStart = (event) => {
-            if (event.code === "Space") {
+            if (event.code === "KeyE") {
                 const words = document.querySelector('.words');
                 words.style.display = 'none';
                 const orbits = document.querySelectorAll('.orbit');
@@ -63,7 +63,7 @@ function Startup() {
             <div className="neptune-orbit orbit">
                 <div className="neptune"></div>
             </div>
-            <p className="words">Press Space!</p>
+            <p className="words">Press E!</p>
         </div>
     )
 }

@@ -3,8 +3,9 @@ html, body {
   height: 100vh;
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
+  overflow-y: hidden;
   box-sizing: border-box;
-  overflow: hidden;
   font-family: NeverMindHand, serif;
 }
 @font-face {
@@ -12,4 +13,7 @@ html, body {
     src: url(NeverMindHand-Bold.ttf);
 }
 
-
+html.scrollEnable, body.scrollEnable {
+  overflow-y: visible;
+  height: 200vh;
+}
