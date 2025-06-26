@@ -51,7 +51,7 @@ function Startup({setSliderDone}) {
             sun.classList.add('black-hole')
             swirl.classList.add('appear')
             logo.style.animation = 'shrink 1s ease-in-out forwards';
-            logo.style.animationDelay = '5s';
+            logo.style.animationDelay = '4s';
         });
         setSliderDone(true);
     }
