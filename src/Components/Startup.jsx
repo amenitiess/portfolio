@@ -2,9 +2,11 @@ import React, { useEffect, useState } from "react";
 import '../Styles/Startup.css';
 
 function Startup() {
+    let flag = true;
     useEffect(() => {
         const handleStart = (event) => {
-            if (event.code === "KeyE") {
+            if (event.code === "KeyE" && flag == true) {
+                flag = false;
                 setTimeout(() => {
                     setShowSlider(true)
                 }, 2800)
