@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import '../Styles/Startup.css';
 
-function Startup() {
+function Startup({setSliderDone}) {
     let flag = true;
     useEffect(() => {
         const handleStart = (event) => {
@@ -50,7 +50,10 @@ function Startup() {
             }, 1000)
             sun.classList.add('black-hole')
             swirl.classList.add('appear')
+            logo.style.animation = 'shrink 1s ease-in-out forwards';
+            logo.style.animationDelay = '5s';
         });
+        setSliderDone(true);
     }
     }, [sliderValue]);
     const handleSliderChange = (event) => {
