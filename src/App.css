@@ -10,7 +10,7 @@ html, body {
 }
 @font-face {
     font-family: NeverMindHand;
-    src: url(NeverMindHand-Bold.ttf);
+    src: url(public/NeverMindHand-Bold.ttf);
 }
 
 html.scrollEnable, body.scrollEnable {
