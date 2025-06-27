@@ -3,6 +3,7 @@ import './App.css'
 import Startup from './Components/Startup'
 import CustomText from './Components/CustomText'
 import NavBar from './Components/NavBar'
+import StarsBackground from './Components/StarsBackground'
 
 function App() {
 
@@ -29,6 +30,7 @@ function App() {
 
   return (
       <div>
+        <StarsBackground />
         {showComponent && <NavBar animateNavBar={animateNavBar} />}
         <Startup setSliderDone={setSliderDone}/>
         {showComponent && <CustomText text={"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."} color={'white'} animate={animateText} direction={'Left'} />}
