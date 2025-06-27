@@ -7,9 +7,6 @@ function Startup({setSliderDone}) {
         const handleStart = (event) => {
             if (event.code === "KeyE" && flag == true) {
                 flag = false;
-                setTimeout(() => {
-                    setShowSlider(true)
-                }, 2800)
                 const words = document.querySelector('.words');
                 words.style.display = 'none';
                 const orbits = document.querySelectorAll('.orbit');
@@ -24,6 +21,9 @@ function Startup({setSliderDone}) {
                     orbit.style.transition = `transform ${duration} ease-in-out`;
                     orbit.style.transform = `translate(-50%, -50%) rotate(0deg)`;
                 });
+                setTimeout(() => {
+                    setShowSlider(true);
+                }, 2100);
             }
         };
         window.addEventListener('keydown', handleStart);
