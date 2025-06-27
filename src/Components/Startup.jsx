@@ -35,39 +35,40 @@ function Startup({setSliderDone}) {
     const [showSlider, setShowSlider] = useState(false);
     const [sliderValue, setSliderValue] = useState(0);
     useEffect(() => {
-    if (sliderValue == 1) {
-        const planets = document.querySelectorAll('.planet')
+        const planets = document.querySelectorAll('.planet');
+        let planetSliderPosition = (sliderValue * 50);
         planets.forEach((planet) => {
-            planet.style.top = '50%';
-            planet.style.left = '50%';
-            const sun = document.querySelector('.sun');
-            const logo = document.querySelector('.logo');
-            const swirl = document.querySelector('.swirl');
+            planet.style.top = planetSliderPosition + '%';
+            planet.style.left = planetSliderPosition + '%';
+        })
+        if (sliderValue == 1) {
             setTimeout(() => {
                 planets.forEach((planet) => {
                     planet.style.opacity = 0;
-                })
-            }, 1000)
-            sun.classList.add('black-hole')
-            swirl.classList.add('appear')
+                });
+            }, 1000);
+            const sun = document.querySelector('.sun');
+            const logo = document.querySelector('.logo');
+            const swirl = document.querySelector('.swirl');
+            sun.classList.add('black-hole');
+            swirl.classList.add('appear');
             logo.style.animation = 'shrink 1s ease-in-out forwards';
             logo.style.animationDelay = '4s';
-        });
-        setSliderDone(true);
-    }
+            setSliderDone(true);
+        }
     }, [sliderValue]);
     const handleSliderChange = (event) => {
         setSliderValue(event.target.value);
         if (event.target.value == 1) {
             setShowSlider(false);
         }
+        
     }
     const handleSliderClick = (event) => {
         if (event.type === 'mouseup' && sliderValue < 1) {
             setSliderValue(0);
         }
     }
-    
 
     
 
