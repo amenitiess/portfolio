@@ -2,12 +2,14 @@ import { useState, useEffect, use } from 'react'
 import './App.css'
 import Startup from './Components/Startup'
 import CustomText from './Components/CustomText'
+import NavBar from './Components/NavBar'
 
 function App() {
 
-  const [showText, setShowText] = useState(false);
+  const [showComponent, setShowComponent] = useState(false);
   const [animateText, setAnimateText] = useState(false);
   const [sliderDone, setSliderDone] = useState(false);
+  const [animateNavBar, setAnimateNavBar] = useState(false);
   
   useEffect(() => {
     if (sliderDone == true) { 
@@ -16,19 +18,21 @@ function App() {
         document.documentElement.classList.add('scrollEnable')
       }, 4000);
       const timer2 = setTimeout(() => {
-        setShowText(true);
+        setShowComponent(true);
       }, 4000)
       const timer3 = setTimeout(() => {
         setAnimateText(true);
+        setAnimateNavBar(true);
       }, 4020)
     }
   }, [sliderDone])
 
   return (
       <div>
+        {showComponent && <NavBar animateNavBar={animateNavBar} />}
         <Startup setSliderDone={setSliderDone}/>
-        {showText && <CustomText text={"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."} color={'white'} animate={animateText} direction={'Left'} />}
-        {showText && <CustomText text={"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."} color={'white'} animate={animateText} direction={'Right'} />}
+        {showComponent && <CustomText text={"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."} color={'white'} animate={animateText} direction={'Left'} />}
+        {showComponent && <CustomText text={"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."} color={'white'} animate={animateText} direction={'Right'} />}
       </div>
   )
 }

@@ -7,6 +7,7 @@ html, body {
   overflow-y: hidden;
   box-sizing: border-box;
   font-family: NeverMindHand, serif;
+  background-color: black;
 }
 @font-face {
     font-family: NeverMindHand;
