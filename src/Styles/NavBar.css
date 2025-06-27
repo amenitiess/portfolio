@@ -9,7 +9,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(75, 0, 130, 0.1);
     -webkit-backdrop-filter: blur(3px);
     backdrop-filter: blur(3px);
     z-index: 1000;
