@@ -5,10 +5,10 @@ function NavBar({animateNavBar}) {
     return (
         <nav className={`navBar ${animateNavBar ? 'navBarAppear' : ''}`}>
             <div className="liContainer">
-                <ul>
-                    <li>Home</li>
-                    <li>About</li>
-                    <li>Contact</li>
+                <ul className="navBarItemsContainer">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#aboutMe">About Me</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
         </nav>

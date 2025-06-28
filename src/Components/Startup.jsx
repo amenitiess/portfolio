@@ -73,37 +73,37 @@ function Startup({setSliderDone}) {
     
 
     return (
-        <div className="logo">
-            <div className="sun">
-                <img className= "swirl" src="swirl.png" />
+            <div className="logo">
+                <div className="sun">
+                    <img className= "swirl" src="swirl.png" />
+                </div>
+                <div className="mercury-orbit orbit">
+                    <div className="mercury planet"></div>
+                </div>
+                <div className="venus-orbit orbit">
+                    <div className="venus planet"></div>
+                </div>
+                <div className="earth-orbit orbit">
+                    <div className="earth planet"></div>
+                </div>
+                <div className="mars-orbit orbit">
+                    <div className="mars planet"></div>
+                </div>
+                <div className="jupiter-orbit orbit">
+                    <div className="jupiter planet"></div>
+                </div>
+                <div className="saturn-orbit orbit">
+                    <div className="saturn planet"></div>
+                </div>
+                <div className="uranus-orbit orbit">
+                    <div className="uranus planet"></div>
+                </div>
+                <div className="neptune-orbit orbit">
+                    <div className="neptune planet"></div>
+                </div>
+                <p className="words">Press E!</p>
+                {showSlider && <input type='range' min='0' max='1' step='0.01' value={sliderValue} className="slider" onChange={handleSliderChange} onMouseUp={handleSliderClick} />}
             </div>
-            <div className="mercury-orbit orbit">
-                <div className="mercury planet"></div>
-            </div>
-            <div className="venus-orbit orbit">
-                <div className="venus planet"></div>
-            </div>
-            <div className="earth-orbit orbit">
-                <div className="earth planet"></div>
-            </div>
-            <div className="mars-orbit orbit">
-                <div className="mars planet"></div>
-            </div>
-            <div className="jupiter-orbit orbit">
-                <div className="jupiter planet"></div>
-            </div>
-            <div className="saturn-orbit orbit">
-                <div className="saturn planet"></div>
-            </div>
-            <div className="uranus-orbit orbit">
-                <div className="uranus planet"></div>
-            </div>
-            <div className="neptune-orbit orbit">
-                <div className="neptune planet"></div>
-            </div>
-            <p className="words">Press E!</p>
-            {showSlider && <input type='range' min='0' max='1' step='0.01' value={sliderValue} className="slider" onChange={handleSliderChange} onMouseUp={handleSliderClick} />}
-        </div>
     )
 }
 export default Startup;
