@@ -1,0 +1,13 @@
+#contact {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 200vh;
+}
+.contact-info {
+    color: white;
+    font-size: 100px;
+}

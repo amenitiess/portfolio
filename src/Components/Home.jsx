@@ -4,12 +4,19 @@ import '../Styles/Home.css'
 
 function Home({animateHome}) {
     return(
-        <div>
+        <section id="home">
             <div className={`projects-container ${animateHome ? 'projects-appear' : ''}`}>
                 <h1>Projects</h1>
                 <div className="list-container">
                     <ul className="projects">
-                        <li>Portfolio</li>
+                        <li>Projects</li>
+                        <li>Projects</li>
+                        <li>Projects</li>
+                        <li>Projects</li>
+                        <li>Projects</li>
+                        <li>Projects</li>
+                        <li>Projects</li>
+                        <li>Projects</li>
                     </ul>
                 </div>
             </div>
@@ -17,14 +24,18 @@ function Home({animateHome}) {
                 <h1>Skills</h1>
                 <div className="list-container">
                     <ul className="skills">
-                        <li>Javascript</li>
-                        <li>Html</li>
-                        <li>Css</li>
-                        <li>React</li>
+                        <li>Skills</li>
+                        <li>Skills</li>
+                        <li>Skills</li>
+                        <li>Skills</li>
+                        <li>Skills</li>
+                        <li>Skills</li>
+                        <li>Skills</li>
+                        <li>Skills</li>
                     </ul>
                 </div>
             </div>
-        </div>
+        </section>
     )
 };
 export default Home;

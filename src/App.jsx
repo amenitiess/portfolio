@@ -5,6 +5,8 @@ import CustomText from './Components/CustomText'
 import NavBar from './Components/NavBar'
 import StarsBackground from './Components/StarsBackground'
 import Home from './Components/Home'
+import AboutMe from './Components/AboutMe'
+import Contact from './Components/Contact'
 
 function App() {
 
@@ -29,9 +31,11 @@ function App() {
   return (
       <div>
         <StarsBackground />
-        {showComponent && <Home animateHome={animateHome} />}
-        {showComponent && <NavBar animateNavBar={animateNavBar} />}
         <Startup setSliderDone={setSliderDone}/>
+        {showComponent && <NavBar animateNavBar={animateNavBar} />}
+        {showComponent && <Home animateHome={animateHome} />}
+        {showComponent && <AboutMe />}
+        {showComponent && <Contact />}
       </div>
   )
 }
