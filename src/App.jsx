@@ -7,6 +7,7 @@ import StarsBackground from './Components/StarsBackground'
 import Home from './Components/Home'
 import AboutMe from './Components/AboutMe'
 import Contact from './Components/Contact'
+import Galaxy from './Components/Galaxy'
 
 function App() {
 
@@ -29,14 +30,16 @@ function App() {
   }, [sliderDone])
 
   return (
-      <div>
-        <StarsBackground />
+      <>
+        <div style={{ width: '100%', height: '100%', position: 'fixed', top: 0, left: 0, zIndex: 0 }}>
+          <Galaxy />
+        </div>
         <Startup setSliderDone={setSliderDone}/>
         {showComponent && <NavBar animateNavBar={animateNavBar} />}
         {showComponent && <Home animateHome={animateHome} />}
         {showComponent && <AboutMe />}
         {showComponent && <Contact />}
-      </div>
+      </>
   )
 }
 
